@@ -38,6 +38,18 @@
     "discovery_source": "arXiv API"
   },
   {
+    "title": "3D Skew Gaussian Splatting with a Free-camera Visualization Engine",
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://arxiv.org/abs/2605.18334",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7161704746"
+  },
+  {
     "title": "3D-USE: From Image-Level to Scene-Level Underwater Enhancement",
     "year": 2026,
     "publication_date": "2026-08-28",
@@ -89,6 +101,18 @@
     "discovery_source": "arXiv API"
   },
   {
+    "title": "4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors",
+    "year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "arXiv",
+    "category": "Dynamic & 4D Reconstruction",
+    "paper_url": "https://arxiv.org/abs/2609.21176",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7213912790"
+  },
+  {
     "title": "4DGS-WAM: Bridging Past and Future with an Object-Centric World Action Model based on 4D Gaussian Splatting",
     "year": 2026,
     "publication_date": "2026-08-26",
@@ -99,6 +123,19 @@
     "added_at": "2026-08-31",
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2608.25956",
+    "discovery_source": "arXiv API"
+  },
+  {
+    "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+    "year": 2026,
+    "publication_date": "2026-11-27",
+    "venue": "arXiv",
+    "category": "Dynamic & 4D Reconstruction",
+    "paper_url": "https://arxiv.org/abs/2611.37956",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.37956",
     "discovery_source": "arXiv API"
   },
   {
@@ -265,6 +302,19 @@
     "source_repo": "chicleee/End-to-End-3D-Reconstruction-Paper-List",
     "source_category": "Novel View Synthesis",
     "reference_synced_at": "2026-08-03"
+  },
+  {
+    "title": "ARCH3D: Agentic Reconstruction of hierarCHical 3D building models",
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "arXiv",
+    "category": "Feed-Forward Geometry & Foundation Models",
+    "paper_url": "https://arxiv.org/abs/2611.36220",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.36220",
+    "discovery_source": "arXiv API"
   },
   {
     "title": "Argos: Adapt Rich Geometric Priors for Generalizable Online Scene-Change-Detection",
@@ -562,6 +612,18 @@
     "discovery_source": "arXiv API"
   },
   {
+    "title": "CompMVR: Compression-Aware Multi-View Restoration Using Diffusion Models for Geometrically Consistent 3D Reconstruction",
+    "year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "arXiv",
+    "category": "Feed-Forward Geometry & Foundation Models",
+    "paper_url": "https://arxiv.org/abs/2610.32800",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7223681828"
+  },
+  {
     "title": "CoMVS-GS: Collaborative Multi-View Stereo and 3D Gaussian Splatting for Surface Reconstruction",
     "year": 2026,
     "publication_date": "2026-08-19",
@@ -644,7 +706,7 @@
     "venue": "arXiv",
     "category": "Gaussian Splatting",
     "paper_url": "https://arxiv.org/abs/2611.22240",
-    "code_url": null,
+    "code_url": "https://github.com/unclearness/cross3dgs",
     "added_at": "2026-11-23",
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2611.22240",
@@ -670,7 +732,7 @@
     "venue": "arXiv",
     "category": "Dynamic & 4D Reconstruction",
     "paper_url": "https://arxiv.org/abs/2611.22095",
-    "code_url": null,
+    "code_url": "https://github.com/cuesplat/cuesplat.github.io",
     "added_at": "2026-11-23",
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2611.22095",
@@ -713,6 +775,18 @@
     "reference_synced_at": "2026-08-03"
   },
   {
+    "title": "DCE-GS: Sparse-View Gaussian Splatting with Depth-Prior-Guided Warm-up and Cross-View Confidence-Guided EMA Supervision",
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://www.researchsquare.com/article/rs-11285307/latest.pdf",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7240049598"
+  },
+  {
     "title": "DecomVoxel: Harnessing 3D-Native Priors with Guided In-situ Denoising Optimization for Decompositional Scene Reconstruction",
     "year": 2026,
     "publication_date": "2026-10-01",
@@ -723,6 +797,19 @@
     "added_at": "2026-10-05",
     "curated": false,
     "openalex_id": "https://openalex.org/W7215920325"
+  },
+  {
+    "title": "Deep Dive into Identity and Cloth-Aware Modeling: Review of Techniques and Datasets for 2D-to-3D Human Reconstruction",
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "arXiv",
+    "category": "Object, Human & 3D Generation",
+    "paper_url": "https://arxiv.org/abs/2611.35962",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.35962",
+    "discovery_source": "arXiv API"
   },
   {
     "title": "Dehaze-GaussianImage: Zero-shot dehazing via Explicit 2D Gaussian splatting representation",
@@ -1350,6 +1437,19 @@
     "discovery_source": "arXiv API"
   },
   {
+    "title": "FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video",
+    "year": 2026,
+    "publication_date": "2026-11-27",
+    "venue": "arXiv",
+    "category": "Dynamic & 4D Reconstruction",
+    "paper_url": "https://arxiv.org/abs/2611.37461",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.37461",
+    "discovery_source": "arXiv API"
+  },
+  {
     "title": "FlyMark: Training-Free Invisible Watermarking of 3D Gaussian Splatting via a Fruit Fly Connectome",
     "year": 2026,
     "publication_date": "2026-10-08",
@@ -1422,6 +1522,18 @@
     "source_repo": "chicleee/End-to-End-3D-Reconstruction-Paper-List",
     "source_category": "Novel View Synthesis",
     "reference_synced_at": "2026-08-03"
+  },
+  {
+    "title": "G3AR: Graph-Guided Neural Visual Geometry for Scalable Multi-Sequence Aerial Registration",
+    "year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "arXiv",
+    "category": "Feed-Forward Geometry & Foundation Models",
+    "paper_url": "https://arxiv.org/abs/2609.16603",
+    "code_url": "https://github.com/Joshimello/g3ar",
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7213435419"
   },
   {
     "title": "GaussCast: Dependency-Aware Shared Block Retrieval for Multi-User Layered 3D Gaussian Splatting",
@@ -1714,6 +1826,18 @@
     "discovery_source": "arXiv API"
   },
   {
+    "title": "Grounding Gaussian Splatting Geometry with Stochastic Solids",
+    "year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://arxiv.org/abs/2601.17835",
+    "code_url": "https://github.com/HKUST-SAIL/Gaussian-Splatting-with-Stochastic-Solids",
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7125812028"
+  },
+  {
     "title": "GroupForward: Building Referable 3D Scenes via Instance-Grouped Feed-Forward Gaussian Splatting",
     "year": 2026,
     "publication_date": "2026-08-18",
@@ -1775,6 +1899,19 @@
     "added_at": "2026-08-24",
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2608.17988",
+    "discovery_source": "arXiv API"
+  },
+  {
+    "title": "GTR-Mesh: Geometry-Texture-Ready Mesh Reconstruction from Multiview Images",
+    "year": 2026,
+    "publication_date": "2026-11-27",
+    "venue": "arXiv",
+    "category": "Feed-Forward Geometry & Foundation Models",
+    "paper_url": "https://arxiv.org/abs/2611.37259",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.37259",
     "discovery_source": "arXiv API"
   },
   {
@@ -1851,6 +1988,18 @@
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2609.04718",
     "discovery_source": "arXiv API"
+  },
+  {
+    "title": "Hologram Representation via Quadratic Phase Gaussian Splatting",
+    "year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://arxiv.org/abs/2609.11434",
+    "code_url": "https://github.com/gsmark36/complex-valued-quadratic-phase-gaussian",
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7212268675"
   },
   {
     "title": "Honeycomb-Surfels: Compact Hexagonal Primitives for Efficient Scene Rendering and Reconstruction",
@@ -2320,6 +2469,18 @@
     "discovery_source": "arXiv API"
   },
   {
+    "title": "M 3: Dense Matching Meets Multi-View Foundation Models for Monocular Gaussian Splatting SLAM",
+    "year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "arXiv",
+    "category": "SLAM, Robotics & Mapping",
+    "paper_url": "https://arxiv.org/abs/2603.16844",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7138945011"
+  },
+  {
     "title": "MagicGarment: Benchmarking Single-Image Standalone 3D Garment Reconstruction",
     "year": 2026,
     "publication_date": "2026-10-14",
@@ -2480,6 +2641,19 @@
     "added_at": "2026-11-09",
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2611.07555",
+    "discovery_source": "arXiv API"
+  },
+  {
+    "title": "MGOE: Mask-Guided Object Exclusion for Feed-Forward 3D Reconstruction",
+    "year": 2026,
+    "publication_date": "2026-11-27",
+    "venue": "arXiv",
+    "category": "Feed-Forward Geometry & Foundation Models",
+    "paper_url": "https://arxiv.org/abs/2611.37560",
+    "code_url": "https://github.com/witsir/MGOE",
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.37560",
     "discovery_source": "arXiv API"
   },
   {
@@ -2748,6 +2922,18 @@
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2608.30423",
     "discovery_source": "arXiv API"
+  },
+  {
+    "title": "OceanXL: Large-scale Underwater 3D Gaussian Splatting via Block Partitioning and Adaptive Pruning",
+    "year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://arxiv.org/abs/2609.29985",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7214349426"
   },
   {
     "title": "OCLDA-GS: Object-Centric Local Deformation-Aware Gaussian Streaming",
@@ -3306,6 +3492,18 @@
     "discovery_source": "arXiv API"
   },
   {
+    "title": "RaySplats: Ray Tracing Based Gaussian Splatting",
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://arxiv.org/abs/2501.19196",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W4407091538"
+  },
+  {
     "title": "RDGSplat: Render-Dedicated Geometry for Novel View Synthesis",
     "year": 2026,
     "publication_date": "2026-10-06",
@@ -3316,6 +3514,19 @@
     "added_at": "2026-10-12",
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2610.09173",
+    "discovery_source": "arXiv API"
+  },
+  {
+    "title": "Reconsolidatable Streaming 3D Reconstruction",
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "arXiv",
+    "category": "Feed-Forward Geometry & Foundation Models",
+    "paper_url": "https://arxiv.org/abs/2611.36099",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.36099",
     "discovery_source": "arXiv API"
   },
   {
@@ -3350,7 +3561,7 @@
     "venue": "arXiv",
     "category": "Feed-Forward Geometry & Foundation Models",
     "paper_url": "https://arxiv.org/abs/2611.23051",
-    "code_url": null,
+    "code_url": "https://github.com/cvlab-kaist/Refin3R",
     "added_at": "2026-11-23",
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2611.23051",
@@ -3382,6 +3593,18 @@
     "reference_synced_at": "2026-08-03"
   },
   {
+    "title": "Relightable Gaussian Splatting for Virtual Production Using Image-Based Illumination",
+    "year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://arxiv.org/abs/2605.09024",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7160942592"
+  },
+  {
     "title": "Remember, Revisit, Revise: Scaffold Memory for Long-Horizon 3D Geometry",
     "year": 2026,
     "publication_date": "2026-10-14",
@@ -3393,6 +3616,18 @@
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2610.19674",
     "discovery_source": "arXiv API"
+  },
+  {
+    "title": "Reparametrizing 3D Gaussian Splatting for Real-Time Palette-based Color and Luminance Editing",
+    "year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://arxiv.org/abs/2609.03897",
+    "code_url": "https://github.com/tedchao/ReparamGS-Palette",
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7208725028"
   },
   {
     "title": "Repurposing Geometric Foundation Models for Multi-view Diffusion",
@@ -3498,6 +3733,18 @@
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2608.18593",
     "discovery_source": "arXiv API"
+  },
+  {
+    "title": "Robust Global Structure-from-Motion via View Graph Pruning",
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "arXiv",
+    "category": "Dynamic & 4D Reconstruction",
+    "paper_url": "https://arxiv.org/abs/2608.22054",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7204168362"
   },
   {
     "title": "RoGe: Novel View Synthesis via End-to-End Implicit Reconstruction and Generation",
@@ -3677,6 +3924,19 @@
     "discovery_source": "arXiv API"
   },
   {
+    "title": "Seeing a Watermark through Insects: Cavity Splatting in 3D Gaussian Scenes",
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://arxiv.org/abs/2611.35523",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.35523",
+    "discovery_source": "arXiv API"
+  },
+  {
     "title": "Seeing the Unseen: Semantic-in-Gaussian for Sparse-View 3D Generalization",
     "year": 2026,
     "publication_date": "2026-08-24",
@@ -3791,6 +4051,19 @@
     "discovery_source": "arXiv API"
   },
   {
+    "title": "SLUSH: Spatially Consistent 3D Lung Shape Reconstruction from Unaligned 2D Clinical X-Ray",
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "arXiv",
+    "category": "Feed-Forward Geometry & Foundation Models",
+    "paper_url": "https://arxiv.org/abs/2611.35961",
+    "code_url": "https://github.com/ai-med/SLUSH",
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.35961",
+    "discovery_source": "arXiv API"
+  },
+  {
     "title": "SMG: Semantic Motion Graph for Monocular Dynamic Gaussian Splatting",
     "year": 2026,
     "publication_date": "2026-08-31",
@@ -3842,6 +4115,18 @@
     "discovery_source": "arXiv API"
   },
   {
+    "title": "Sparse-View 4D Gaussian Splatting via Spatiotemporal Priors and Generative Assistance",
+    "year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "arXiv",
+    "category": "Dynamic & 4D Reconstruction",
+    "paper_url": "https://arxiv.org/abs/2610.04606",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7220699515"
+  },
+  {
     "title": "Spatial MIMO Channel Rendering: A 3D Gaussian Splatting Approach",
     "year": 2026,
     "publication_date": "2026-10-27",
@@ -3864,6 +4149,18 @@
     "added_at": "2026-11-23",
     "curated": false,
     "openalex_id": "https://openalex.org/W7235891726"
+  },
+  {
+    "title": "SplatBus: A Gaussian Splatting Viewer Framework via GPU Interprocess Communication",
+    "year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://arxiv.org/abs/2601.15431",
+    "code_url": "https://github.com/RockyXu66/splatbus",
+    "added_at": "2026-11-30",
+    "curated": false,
+    "openalex_id": "https://openalex.org/W7125503074"
   },
   {
     "title": "SplatGuide: Geometric Priors from 3D Gaussians for Pose-Free Novel View Synthesis",
@@ -3889,6 +4186,19 @@
     "added_at": "2026-10-12",
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2610.13503",
+    "discovery_source": "arXiv API"
+  },
+  {
+    "title": "SplatTether: Tightly Coupled Visual-Inertial Localization with 3D Gaussian Splatting Maps via Learned Correspondence Uncertainty",
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://arxiv.org/abs/2611.35452",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.35452",
     "discovery_source": "arXiv API"
   },
   {
@@ -3926,6 +4236,19 @@
     "added_at": "2026-08-24",
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2608.17420",
+    "discovery_source": "arXiv API"
+  },
+  {
+    "title": "SSF-GS: Steady-State Filtered Densification for Efficient 3D Gaussian Splatting",
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://arxiv.org/abs/2611.35382",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.35382",
     "discovery_source": "arXiv API"
   },
   {
@@ -4167,6 +4490,19 @@
     "openalex_id": "https://openalex.org/W7204120459"
   },
   {
+    "title": "TESLA: Native 4D Gaussian Splatting Generation with Temporally Structured Latents",
+    "year": 2026,
+    "publication_date": "2026-11-27",
+    "venue": "arXiv",
+    "category": "Dynamic & 4D Reconstruction",
+    "paper_url": "https://arxiv.org/abs/2611.37387",
+    "code_url": "https://weiqi-zhang.github.io/TESLA",
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.37387",
+    "discovery_source": "arXiv API"
+  },
+  {
     "title": "Thin-Client Interactive Gaussian Adaptive Streaming over HTTP/3",
     "year": 2026,
     "publication_date": "2026-11-05",
@@ -4317,6 +4653,19 @@
     "reference_synced_at": "2026-08-03"
   },
   {
+    "title": "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
+    "year": 2026,
+    "publication_date": "2026-11-27",
+    "venue": "arXiv",
+    "category": "Object, Human & 3D Generation",
+    "paper_url": "https://arxiv.org/abs/2611.37087",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.37087",
+    "discovery_source": "arXiv API"
+  },
+  {
     "title": "UniQueR: Unified Query-based Feedforward 3D Reconstruction",
     "year": 2026,
     "venue": "arXiv",
@@ -4364,6 +4713,19 @@
     "source_repo": "chicleee/End-to-End-3D-Reconstruction-Paper-List",
     "source_category": "3D Reconstruction",
     "reference_synced_at": "2026-08-03"
+  },
+  {
+    "title": "UPP-Gauss: Ultrasound Propagation Physics-informed Gaussian Splatting for B-mode Novel-View Synthesis",
+    "year": 2026,
+    "publication_date": "2026-11-25",
+    "venue": "arXiv",
+    "category": "Gaussian Splatting",
+    "paper_url": "https://arxiv.org/abs/2611.33920",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.33920",
+    "discovery_source": "arXiv API"
   },
   {
     "title": "VA-Assembly: View-Aligned Score Guidance for Training-Free 3D Part Assembly",
@@ -4731,6 +5093,19 @@
     "added_at": "2026-10-05",
     "curated": false,
     "arxiv_id": "https://arxiv.org/abs/2609.37816",
+    "discovery_source": "arXiv API"
+  },
+  {
+    "title": "WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion",
+    "year": 2026,
+    "publication_date": "2026-11-25",
+    "venue": "arXiv",
+    "category": "Feed-Forward Geometry & Foundation Models",
+    "paper_url": "https://arxiv.org/abs/2611.34810",
+    "code_url": null,
+    "added_at": "2026-11-30",
+    "curated": false,
+    "arxiv_id": "https://arxiv.org/abs/2611.34810",
     "discovery_source": "arXiv API"
   },
   {

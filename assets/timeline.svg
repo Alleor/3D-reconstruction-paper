@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="68672" viewBox="0 0 1800 68672" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="73178" viewBox="0 0 1800 73178" role="img" aria-labelledby="title description">
 <title id="title">3D Reconstruction Paper Development Timeline</title>
-<desc id="description">454 papers from 2021 to 2026, arranged around a central timeline and colored by research category.</desc>
+<desc id="description">484 papers from 2021 to 2026, arranged around a central timeline and colored by research category.</desc>
 <style>
 text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 .background { fill: #0B1020; }
@@ -21,9 +21,9 @@ text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSyst
 .subheading { fill: #94A3B8; font-size: 18px; }
 .legend { fill: #CBD5E1; font-size: 15px; }
 </style>
-<rect width="1800" height="68672" class="background"/>
+<rect width="1800" height="73178" class="background"/>
 <text x="900" y="70" class="heading" text-anchor="middle">3D Reconstruction · Development Timeline</text>
-<text x="900" y="105" class="subheading" text-anchor="middle">454 papers · 2021–Present · oldest to newest · click PAPER or CODE</text>
+<text x="900" y="105" class="subheading" text-anchor="middle">484 papers · 2021–Present · oldest to newest · click PAPER or CODE</text>
 <circle cx="110" cy="181" r="7" fill="#60A5FA"/>
 <text x="128" y="186" class="legend">Feed-Forward Geometry</text>
 <circle cx="530" cy="181" r="7" fill="#2DD4BF"/>
@@ -40,7 +40,7 @@ text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSyst
 <text x="968" y="220" class="legend">Semantic Reconstruction</text>
 <circle cx="1370" cy="215" r="7" fill="#F87171"/>
 <text x="1388" y="220" class="legend">SLAM &amp; Mapping</text>
-<line x1="900" y1="260" x2="900" y2="68617" class="main-line"/>
+<line x1="900" y1="260" x2="900" y2="73123" class="main-line"/>
 <rect x="836" y="300" width="128" height="52" rx="26" class="year"/>
 <text x="900" y="335" class="year-text" text-anchor="middle">2021</text>
 <g class="paper" data-title="D-NeRF: Neural Radiance Fields for Dynamic Scenes">
@@ -6084,7 +6084,7 @@ text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSyst
 <text x="1058" y="64918" class="title">Training from Workstations to Mobile Devices</text>
 </a>
 <a href="https://arxiv.org/abs/2611.22240" target="_blank"><text x="1058" y="64941" class="link">PAPER ↗</text></a>
-<text x="1152" y="64941" class="muted">CODE PENDING</text>
+<a href="https://github.com/unclearness/cross3dgs" target="_blank"><text x="1152" y="64941" class="link">CODE ↗</text></a>
 </g>
 <g class="paper" data-title="CueSplat: Learning to Schedule Sparse Deformation for Dynamic Gaussian Splatting on Edge Devices">
 <line x1="770" y1="65051.0" x2="900" y2="65051.0" class="connector"/>
@@ -6098,7 +6098,7 @@ text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSyst
 <text x="98" y="65066" class="title">Dynamic Gaussian Splatting on Edge Devices</text>
 </a>
 <a href="https://arxiv.org/abs/2611.22095" target="_blank"><text x="98" y="65089" class="link">PAPER ↗</text></a>
-<text x="192" y="65089" class="muted">CODE PENDING</text>
+<a href="https://github.com/cuesplat/cuesplat.github.io" target="_blank"><text x="192" y="65089" class="link">CODE ↗</text></a>
 </g>
 <g class="paper" data-title="DOOM-GS: Dynamic Out-of-core Optimization for Massive Gaussian Splatting">
 <line x1="1030" y1="65199.0" x2="900" y2="65199.0" class="connector"/>
@@ -6168,7 +6168,7 @@ text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSyst
 <text x="1058" y="65806" class="title">3D Reconstruction</text>
 </a>
 <a href="https://arxiv.org/abs/2611.23051" target="_blank"><text x="1058" y="65829" class="link">PAPER ↗</text></a>
-<text x="1152" y="65829" class="muted">CODE PENDING</text>
+<a href="https://github.com/cvlab-kaist/Refin3R" target="_blank"><text x="1152" y="65829" class="link">CODE ↗</text></a>
 </g>
 <g class="paper" data-title="ReTouchGS: Ultralight Render-free Aesthetic Color Enhancement and Transfer for 3D Gaussian Splatting">
 <line x1="770" y1="65939.0" x2="900" y2="65939.0" class="connector"/>
@@ -6421,5 +6421,428 @@ text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSyst
 <a href="https://arxiv.org/abs/2611.27407" target="_blank"><text x="1058" y="68471" class="link">PAPER ↗</text></a>
 <text x="1152" y="68471" class="muted">CODE PENDING</text>
 </g>
-<path d="M 887 68600 L 900 68624 L 913 68600" fill="#94A3B8"/>
+<g class="paper" data-title="UPP-Gauss: Ultrasound Propagation Physics-informed Gaussian Splatting for B-mode Novel-View Synthesis">
+<line x1="770" y1="68581.0" x2="900" y2="68581.0" class="connector"/>
+<circle cx="900" cy="68581.0" r="9" fill="#F472B6" class="node"/>
+<rect x="70" y="68518" width="700" height="126" rx="18" class="card" stroke="#F472B6"/>
+<rect x="70" y="68518" width="8" height="126" rx="4" fill="#F472B6"/>
+<text x="98" y="68545" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="746" y="68545" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://arxiv.org/abs/2611.33920" target="_blank">
+<text x="98" y="68574" class="title">UPP-Gauss: Ultrasound Propagation Physics-informed</text>
+<text x="98" y="68596" class="title">Gaussian Splatting for B-mode Novel-View Synthesis</text>
+</a>
+<a href="https://arxiv.org/abs/2611.33920" target="_blank"><text x="98" y="68619" class="link">PAPER ↗</text></a>
+<text x="192" y="68619" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion">
+<line x1="1030" y1="68729.0" x2="900" y2="68729.0" class="connector"/>
+<circle cx="900" cy="68729.0" r="9" fill="#60A5FA" class="node"/>
+<rect x="1030" y="68666" width="700" height="126" rx="18" class="card" stroke="#60A5FA"/>
+<rect x="1030" y="68666" width="8" height="126" rx="4" fill="#60A5FA"/>
+<text x="1058" y="68693" class="meta" fill="#60A5FA">arXiv 2026</text>
+<text x="1706" y="68693" class="category" text-anchor="end">Feed-Forward Geometry</text>
+<a href="https://arxiv.org/abs/2611.34810" target="_blank">
+<text x="1058" y="68722" class="title">WorldExpand: Building Coherent 3D Worlds via Sparse</text>
+<text x="1058" y="68744" class="title">Joint Panoramic Expansion</text>
+</a>
+<a href="https://arxiv.org/abs/2611.34810" target="_blank"><text x="1058" y="68767" class="link">PAPER ↗</text></a>
+<text x="1152" y="68767" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="3D Skew Gaussian Splatting with a Free-camera Visualization Engine">
+<line x1="770" y1="68877.0" x2="900" y2="68877.0" class="connector"/>
+<circle cx="900" cy="68877.0" r="9" fill="#F472B6" class="node"/>
+<rect x="70" y="68814" width="700" height="126" rx="18" class="card" stroke="#F472B6"/>
+<rect x="70" y="68814" width="8" height="126" rx="4" fill="#F472B6"/>
+<text x="98" y="68841" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="746" y="68841" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://arxiv.org/abs/2605.18334" target="_blank">
+<text x="98" y="68870" class="title">3D Skew Gaussian Splatting with a Free-camera</text>
+<text x="98" y="68892" class="title">Visualization Engine</text>
+</a>
+<a href="https://arxiv.org/abs/2605.18334" target="_blank"><text x="98" y="68915" class="link">PAPER ↗</text></a>
+<text x="192" y="68915" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="ARCH3D: Agentic Reconstruction of hierarCHical 3D building models">
+<line x1="1030" y1="69025.0" x2="900" y2="69025.0" class="connector"/>
+<circle cx="900" cy="69025.0" r="9" fill="#60A5FA" class="node"/>
+<rect x="1030" y="68962" width="700" height="126" rx="18" class="card" stroke="#60A5FA"/>
+<rect x="1030" y="68962" width="8" height="126" rx="4" fill="#60A5FA"/>
+<text x="1058" y="68989" class="meta" fill="#60A5FA">arXiv 2026</text>
+<text x="1706" y="68989" class="category" text-anchor="end">Feed-Forward Geometry</text>
+<a href="https://arxiv.org/abs/2611.36220" target="_blank">
+<text x="1058" y="69018" class="title">ARCH3D: Agentic Reconstruction of hierarCHical 3D</text>
+<text x="1058" y="69040" class="title">building models</text>
+</a>
+<a href="https://arxiv.org/abs/2611.36220" target="_blank"><text x="1058" y="69063" class="link">PAPER ↗</text></a>
+<text x="1152" y="69063" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="DCE-GS: Sparse-View Gaussian Splatting with Depth-Prior-Guided Warm-up and Cross-View Confidence-Guided EMA Supervision">
+<line x1="770" y1="69184.0" x2="900" y2="69184.0" class="connector"/>
+<circle cx="900" cy="69184.0" r="9" fill="#F472B6" class="node"/>
+<rect x="70" y="69110" width="700" height="148" rx="18" class="card" stroke="#F472B6"/>
+<rect x="70" y="69110" width="8" height="148" rx="4" fill="#F472B6"/>
+<text x="98" y="69137" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="746" y="69137" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://www.researchsquare.com/article/rs-11285307/latest.pdf" target="_blank">
+<text x="98" y="69166" class="title">DCE-GS: Sparse-View Gaussian Splatting with</text>
+<text x="98" y="69188" class="title">Depth-Prior-Guided Warm-up and Cross-View</text>
+<text x="98" y="69210" class="title">Confidence-Guided EMA Supervision</text>
+</a>
+<a href="https://www.researchsquare.com/article/rs-11285307/latest.pdf" target="_blank"><text x="98" y="69233" class="link">PAPER ↗</text></a>
+<text x="192" y="69233" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="Deep Dive into Identity and Cloth-Aware Modeling: Review of Techniques and Datasets for 2D-to-3D Human Reconstruction">
+<line x1="1030" y1="69354.0" x2="900" y2="69354.0" class="connector"/>
+<circle cx="900" cy="69354.0" r="9" fill="#FACC15" class="node"/>
+<rect x="1030" y="69280" width="700" height="148" rx="18" class="card" stroke="#FACC15"/>
+<rect x="1030" y="69280" width="8" height="148" rx="4" fill="#FACC15"/>
+<text x="1058" y="69307" class="meta" fill="#FACC15">arXiv 2026</text>
+<text x="1706" y="69307" class="category" text-anchor="end">Object, Human &amp; Generation</text>
+<a href="https://arxiv.org/abs/2611.35962" target="_blank">
+<text x="1058" y="69336" class="title">Deep Dive into Identity and Cloth-Aware Modeling:</text>
+<text x="1058" y="69358" class="title">Review of Techniques and Datasets for 2D-to-3D Human</text>
+<text x="1058" y="69380" class="title">Reconstruction</text>
+</a>
+<a href="https://arxiv.org/abs/2611.35962" target="_blank"><text x="1058" y="69403" class="link">PAPER ↗</text></a>
+<text x="1152" y="69403" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="RaySplats: Ray Tracing Based Gaussian Splatting">
+<line x1="770" y1="69502.0" x2="900" y2="69502.0" class="connector"/>
+<circle cx="900" cy="69502.0" r="9" fill="#F472B6" class="node"/>
+<rect x="70" y="69450" width="700" height="104" rx="18" class="card" stroke="#F472B6"/>
+<rect x="70" y="69450" width="8" height="104" rx="4" fill="#F472B6"/>
+<text x="98" y="69477" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="746" y="69477" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://arxiv.org/abs/2501.19196" target="_blank">
+<text x="98" y="69506" class="title">RaySplats: Ray Tracing Based Gaussian Splatting</text>
+</a>
+<a href="https://arxiv.org/abs/2501.19196" target="_blank"><text x="98" y="69529" class="link">PAPER ↗</text></a>
+<text x="192" y="69529" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="Reconsolidatable Streaming 3D Reconstruction">
+<line x1="1030" y1="69628.0" x2="900" y2="69628.0" class="connector"/>
+<circle cx="900" cy="69628.0" r="9" fill="#60A5FA" class="node"/>
+<rect x="1030" y="69576" width="700" height="104" rx="18" class="card" stroke="#60A5FA"/>
+<rect x="1030" y="69576" width="8" height="104" rx="4" fill="#60A5FA"/>
+<text x="1058" y="69603" class="meta" fill="#60A5FA">arXiv 2026</text>
+<text x="1706" y="69603" class="category" text-anchor="end">Feed-Forward Geometry</text>
+<a href="https://arxiv.org/abs/2611.36099" target="_blank">
+<text x="1058" y="69632" class="title">Reconsolidatable Streaming 3D Reconstruction</text>
+</a>
+<a href="https://arxiv.org/abs/2611.36099" target="_blank"><text x="1058" y="69655" class="link">PAPER ↗</text></a>
+<text x="1152" y="69655" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="Robust Global Structure-from-Motion via View Graph Pruning">
+<line x1="770" y1="69765.0" x2="900" y2="69765.0" class="connector"/>
+<circle cx="900" cy="69765.0" r="9" fill="#FB923C" class="node"/>
+<rect x="70" y="69702" width="700" height="126" rx="18" class="card" stroke="#FB923C"/>
+<rect x="70" y="69702" width="8" height="126" rx="4" fill="#FB923C"/>
+<text x="98" y="69729" class="meta" fill="#FB923C">arXiv 2026</text>
+<text x="746" y="69729" class="category" text-anchor="end">Dynamic &amp; 4D</text>
+<a href="https://arxiv.org/abs/2608.22054" target="_blank">
+<text x="98" y="69758" class="title">Robust Global Structure-from-Motion via View Graph</text>
+<text x="98" y="69780" class="title">Pruning</text>
+</a>
+<a href="https://arxiv.org/abs/2608.22054" target="_blank"><text x="98" y="69803" class="link">PAPER ↗</text></a>
+<text x="192" y="69803" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="Seeing a Watermark through Insects: Cavity Splatting in 3D Gaussian Scenes">
+<line x1="1030" y1="69913.0" x2="900" y2="69913.0" class="connector"/>
+<circle cx="900" cy="69913.0" r="9" fill="#F472B6" class="node"/>
+<rect x="1030" y="69850" width="700" height="126" rx="18" class="card" stroke="#F472B6"/>
+<rect x="1030" y="69850" width="8" height="126" rx="4" fill="#F472B6"/>
+<text x="1058" y="69877" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="1706" y="69877" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://arxiv.org/abs/2611.35523" target="_blank">
+<text x="1058" y="69906" class="title">Seeing a Watermark through Insects: Cavity Splatting</text>
+<text x="1058" y="69928" class="title">in 3D Gaussian Scenes</text>
+</a>
+<a href="https://arxiv.org/abs/2611.35523" target="_blank"><text x="1058" y="69951" class="link">PAPER ↗</text></a>
+<text x="1152" y="69951" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="SLUSH: Spatially Consistent 3D Lung Shape Reconstruction from Unaligned 2D Clinical X-Ray">
+<line x1="770" y1="70061.0" x2="900" y2="70061.0" class="connector"/>
+<circle cx="900" cy="70061.0" r="9" fill="#60A5FA" class="node"/>
+<rect x="70" y="69998" width="700" height="126" rx="18" class="card" stroke="#60A5FA"/>
+<rect x="70" y="69998" width="8" height="126" rx="4" fill="#60A5FA"/>
+<text x="98" y="70025" class="meta" fill="#60A5FA">arXiv 2026</text>
+<text x="746" y="70025" class="category" text-anchor="end">Feed-Forward Geometry</text>
+<a href="https://arxiv.org/abs/2611.35961" target="_blank">
+<text x="98" y="70054" class="title">SLUSH: Spatially Consistent 3D Lung Shape</text>
+<text x="98" y="70076" class="title">Reconstruction from Unaligned 2D Clinical X-Ray</text>
+</a>
+<a href="https://arxiv.org/abs/2611.35961" target="_blank"><text x="98" y="70099" class="link">PAPER ↗</text></a>
+<a href="https://github.com/ai-med/SLUSH" target="_blank"><text x="192" y="70099" class="link">CODE ↗</text></a>
+</g>
+<g class="paper" data-title="SplatTether: Tightly Coupled Visual-Inertial Localization with 3D Gaussian Splatting Maps via Learned Correspondence Uncertainty">
+<line x1="1030" y1="70220.0" x2="900" y2="70220.0" class="connector"/>
+<circle cx="900" cy="70220.0" r="9" fill="#F472B6" class="node"/>
+<rect x="1030" y="70146" width="700" height="148" rx="18" class="card" stroke="#F472B6"/>
+<rect x="1030" y="70146" width="8" height="148" rx="4" fill="#F472B6"/>
+<text x="1058" y="70173" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="1706" y="70173" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://arxiv.org/abs/2611.35452" target="_blank">
+<text x="1058" y="70202" class="title">SplatTether: Tightly Coupled Visual-Inertial</text>
+<text x="1058" y="70224" class="title">Localization with 3D Gaussian Splatting Maps via</text>
+<text x="1058" y="70246" class="title">Learned Correspondence Uncertainty</text>
+</a>
+<a href="https://arxiv.org/abs/2611.35452" target="_blank"><text x="1058" y="70269" class="link">PAPER ↗</text></a>
+<text x="1152" y="70269" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="SSF-GS: Steady-State Filtered Densification for Efficient 3D Gaussian Splatting">
+<line x1="770" y1="70379.0" x2="900" y2="70379.0" class="connector"/>
+<circle cx="900" cy="70379.0" r="9" fill="#F472B6" class="node"/>
+<rect x="70" y="70316" width="700" height="126" rx="18" class="card" stroke="#F472B6"/>
+<rect x="70" y="70316" width="8" height="126" rx="4" fill="#F472B6"/>
+<text x="98" y="70343" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="746" y="70343" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://arxiv.org/abs/2611.35382" target="_blank">
+<text x="98" y="70372" class="title">SSF-GS: Steady-State Filtered Densification for</text>
+<text x="98" y="70394" class="title">Efficient 3D Gaussian Splatting</text>
+</a>
+<a href="https://arxiv.org/abs/2611.35382" target="_blank"><text x="98" y="70417" class="link">PAPER ↗</text></a>
+<text x="192" y="70417" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids">
+<line x1="1030" y1="70527.0" x2="900" y2="70527.0" class="connector"/>
+<circle cx="900" cy="70527.0" r="9" fill="#FB923C" class="node"/>
+<rect x="1030" y="70464" width="700" height="126" rx="18" class="card" stroke="#FB923C"/>
+<rect x="1030" y="70464" width="8" height="126" rx="4" fill="#FB923C"/>
+<text x="1058" y="70491" class="meta" fill="#FB923C">arXiv 2026</text>
+<text x="1706" y="70491" class="category" text-anchor="end">Dynamic &amp; 4D</text>
+<a href="https://arxiv.org/abs/2611.37956" target="_blank">
+<text x="1058" y="70520" class="title">4EVER: Efficient and Exact Rendering for Volumetric</text>
+<text x="1058" y="70542" class="title">Video with 4D Ellipsoids</text>
+</a>
+<a href="https://arxiv.org/abs/2611.37956" target="_blank"><text x="1058" y="70565" class="link">PAPER ↗</text></a>
+<text x="1152" y="70565" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video">
+<line x1="770" y1="70675.0" x2="900" y2="70675.0" class="connector"/>
+<circle cx="900" cy="70675.0" r="9" fill="#FB923C" class="node"/>
+<rect x="70" y="70612" width="700" height="126" rx="18" class="card" stroke="#FB923C"/>
+<rect x="70" y="70612" width="8" height="126" rx="4" fill="#FB923C"/>
+<text x="98" y="70639" class="meta" fill="#FB923C">arXiv 2026</text>
+<text x="746" y="70639" class="category" text-anchor="end">Dynamic &amp; 4D</text>
+<a href="https://arxiv.org/abs/2611.37461" target="_blank">
+<text x="98" y="70668" class="title">FlowSurf4D: Dynamic Surface Reconstruction with Dense</text>
+<text x="98" y="70690" class="title">Correspondences from Multi-View Video</text>
+</a>
+<a href="https://arxiv.org/abs/2611.37461" target="_blank"><text x="98" y="70713" class="link">PAPER ↗</text></a>
+<text x="192" y="70713" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="GTR-Mesh: Geometry-Texture-Ready Mesh Reconstruction from Multiview Images">
+<line x1="1030" y1="70823.0" x2="900" y2="70823.0" class="connector"/>
+<circle cx="900" cy="70823.0" r="9" fill="#60A5FA" class="node"/>
+<rect x="1030" y="70760" width="700" height="126" rx="18" class="card" stroke="#60A5FA"/>
+<rect x="1030" y="70760" width="8" height="126" rx="4" fill="#60A5FA"/>
+<text x="1058" y="70787" class="meta" fill="#60A5FA">arXiv 2026</text>
+<text x="1706" y="70787" class="category" text-anchor="end">Feed-Forward Geometry</text>
+<a href="https://arxiv.org/abs/2611.37259" target="_blank">
+<text x="1058" y="70816" class="title">GTR-Mesh: Geometry-Texture-Ready Mesh Reconstruction</text>
+<text x="1058" y="70838" class="title">from Multiview Images</text>
+</a>
+<a href="https://arxiv.org/abs/2611.37259" target="_blank"><text x="1058" y="70861" class="link">PAPER ↗</text></a>
+<text x="1152" y="70861" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="MGOE: Mask-Guided Object Exclusion for Feed-Forward 3D Reconstruction">
+<line x1="770" y1="70971.0" x2="900" y2="70971.0" class="connector"/>
+<circle cx="900" cy="70971.0" r="9" fill="#60A5FA" class="node"/>
+<rect x="70" y="70908" width="700" height="126" rx="18" class="card" stroke="#60A5FA"/>
+<rect x="70" y="70908" width="8" height="126" rx="4" fill="#60A5FA"/>
+<text x="98" y="70935" class="meta" fill="#60A5FA">arXiv 2026</text>
+<text x="746" y="70935" class="category" text-anchor="end">Feed-Forward Geometry</text>
+<a href="https://arxiv.org/abs/2611.37560" target="_blank">
+<text x="98" y="70964" class="title">MGOE: Mask-Guided Object Exclusion for Feed-Forward 3D</text>
+<text x="98" y="70986" class="title">Reconstruction</text>
+</a>
+<a href="https://arxiv.org/abs/2611.37560" target="_blank"><text x="98" y="71009" class="link">PAPER ↗</text></a>
+<a href="https://github.com/witsir/MGOE" target="_blank"><text x="192" y="71009" class="link">CODE ↗</text></a>
+</g>
+<g class="paper" data-title="TESLA: Native 4D Gaussian Splatting Generation with Temporally Structured Latents">
+<line x1="1030" y1="71119.0" x2="900" y2="71119.0" class="connector"/>
+<circle cx="900" cy="71119.0" r="9" fill="#FB923C" class="node"/>
+<rect x="1030" y="71056" width="700" height="126" rx="18" class="card" stroke="#FB923C"/>
+<rect x="1030" y="71056" width="8" height="126" rx="4" fill="#FB923C"/>
+<text x="1058" y="71083" class="meta" fill="#FB923C">arXiv 2026</text>
+<text x="1706" y="71083" class="category" text-anchor="end">Dynamic &amp; 4D</text>
+<a href="https://arxiv.org/abs/2611.37387" target="_blank">
+<text x="1058" y="71112" class="title">TESLA: Native 4D Gaussian Splatting Generation with</text>
+<text x="1058" y="71134" class="title">Temporally Structured Latents</text>
+</a>
+<a href="https://arxiv.org/abs/2611.37387" target="_blank"><text x="1058" y="71157" class="link">PAPER ↗</text></a>
+<a href="https://weiqi-zhang.github.io/TESLA" target="_blank"><text x="1152" y="71157" class="link">CODE ↗</text></a>
+</g>
+<g class="paper" data-title="UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting">
+<line x1="770" y1="71267.0" x2="900" y2="71267.0" class="connector"/>
+<circle cx="900" cy="71267.0" r="9" fill="#FACC15" class="node"/>
+<rect x="70" y="71204" width="700" height="126" rx="18" class="card" stroke="#FACC15"/>
+<rect x="70" y="71204" width="8" height="126" rx="4" fill="#FACC15"/>
+<text x="98" y="71231" class="meta" fill="#FACC15">arXiv 2026</text>
+<text x="746" y="71231" class="category" text-anchor="end">Object, Human &amp; Generation</text>
+<a href="https://arxiv.org/abs/2611.37087" target="_blank">
+<text x="98" y="71260" class="title">UniFoS: Unifying 3D Foundation Priors with Stereo</text>
+<text x="98" y="71282" class="title">Geometry for Real-Time Human Gaussian Splatting</text>
+</a>
+<a href="https://arxiv.org/abs/2611.37087" target="_blank"><text x="98" y="71305" class="link">PAPER ↗</text></a>
+<text x="192" y="71305" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors">
+<line x1="1030" y1="71426.0" x2="900" y2="71426.0" class="connector"/>
+<circle cx="900" cy="71426.0" r="9" fill="#FB923C" class="node"/>
+<rect x="1030" y="71352" width="700" height="148" rx="18" class="card" stroke="#FB923C"/>
+<rect x="1030" y="71352" width="8" height="148" rx="4" fill="#FB923C"/>
+<text x="1058" y="71379" class="meta" fill="#FB923C">arXiv 2026</text>
+<text x="1706" y="71379" class="category" text-anchor="end">Dynamic &amp; 4D</text>
+<a href="https://arxiv.org/abs/2609.21176" target="_blank">
+<text x="1058" y="71408" class="title">4DGS-Fixer: Generative Sparse-View 4D Gaussian</text>
+<text x="1058" y="71430" class="title">Splatting with Iterative Refinement Guided by Video</text>
+<text x="1058" y="71452" class="title">Diffusion Priors</text>
+</a>
+<a href="https://arxiv.org/abs/2609.21176" target="_blank"><text x="1058" y="71475" class="link">PAPER ↗</text></a>
+<text x="1152" y="71475" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="CompMVR: Compression-Aware Multi-View Restoration Using Diffusion Models for Geometrically Consistent 3D Reconstruction">
+<line x1="770" y1="71596.0" x2="900" y2="71596.0" class="connector"/>
+<circle cx="900" cy="71596.0" r="9" fill="#60A5FA" class="node"/>
+<rect x="70" y="71522" width="700" height="148" rx="18" class="card" stroke="#60A5FA"/>
+<rect x="70" y="71522" width="8" height="148" rx="4" fill="#60A5FA"/>
+<text x="98" y="71549" class="meta" fill="#60A5FA">arXiv 2026</text>
+<text x="746" y="71549" class="category" text-anchor="end">Feed-Forward Geometry</text>
+<a href="https://arxiv.org/abs/2610.32800" target="_blank">
+<text x="98" y="71578" class="title">CompMVR: Compression-Aware Multi-View Restoration</text>
+<text x="98" y="71600" class="title">Using Diffusion Models for Geometrically Consistent 3D</text>
+<text x="98" y="71622" class="title">Reconstruction</text>
+</a>
+<a href="https://arxiv.org/abs/2610.32800" target="_blank"><text x="98" y="71645" class="link">PAPER ↗</text></a>
+<text x="192" y="71645" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="G3AR: Graph-Guided Neural Visual Geometry for Scalable Multi-Sequence Aerial Registration">
+<line x1="1030" y1="71755.0" x2="900" y2="71755.0" class="connector"/>
+<circle cx="900" cy="71755.0" r="9" fill="#60A5FA" class="node"/>
+<rect x="1030" y="71692" width="700" height="126" rx="18" class="card" stroke="#60A5FA"/>
+<rect x="1030" y="71692" width="8" height="126" rx="4" fill="#60A5FA"/>
+<text x="1058" y="71719" class="meta" fill="#60A5FA">arXiv 2026</text>
+<text x="1706" y="71719" class="category" text-anchor="end">Feed-Forward Geometry</text>
+<a href="https://arxiv.org/abs/2609.16603" target="_blank">
+<text x="1058" y="71748" class="title">G3AR: Graph-Guided Neural Visual Geometry for Scalable</text>
+<text x="1058" y="71770" class="title">Multi-Sequence Aerial Registration</text>
+</a>
+<a href="https://arxiv.org/abs/2609.16603" target="_blank"><text x="1058" y="71793" class="link">PAPER ↗</text></a>
+<a href="https://github.com/Joshimello/g3ar" target="_blank"><text x="1152" y="71793" class="link">CODE ↗</text></a>
+</g>
+<g class="paper" data-title="Grounding Gaussian Splatting Geometry with Stochastic Solids">
+<line x1="770" y1="71903.0" x2="900" y2="71903.0" class="connector"/>
+<circle cx="900" cy="71903.0" r="9" fill="#F472B6" class="node"/>
+<rect x="70" y="71840" width="700" height="126" rx="18" class="card" stroke="#F472B6"/>
+<rect x="70" y="71840" width="8" height="126" rx="4" fill="#F472B6"/>
+<text x="98" y="71867" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="746" y="71867" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://arxiv.org/abs/2601.17835" target="_blank">
+<text x="98" y="71896" class="title">Grounding Gaussian Splatting Geometry with Stochastic</text>
+<text x="98" y="71918" class="title">Solids</text>
+</a>
+<a href="https://arxiv.org/abs/2601.17835" target="_blank"><text x="98" y="71941" class="link">PAPER ↗</text></a>
+<a href="https://github.com/HKUST-SAIL/Gaussian-Splatting-with-Stochastic-Solids" target="_blank"><text x="192" y="71941" class="link">CODE ↗</text></a>
+</g>
+<g class="paper" data-title="Hologram Representation via Quadratic Phase Gaussian Splatting">
+<line x1="1030" y1="72051.0" x2="900" y2="72051.0" class="connector"/>
+<circle cx="900" cy="72051.0" r="9" fill="#F472B6" class="node"/>
+<rect x="1030" y="71988" width="700" height="126" rx="18" class="card" stroke="#F472B6"/>
+<rect x="1030" y="71988" width="8" height="126" rx="4" fill="#F472B6"/>
+<text x="1058" y="72015" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="1706" y="72015" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://arxiv.org/abs/2609.11434" target="_blank">
+<text x="1058" y="72044" class="title">Hologram Representation via Quadratic Phase Gaussian</text>
+<text x="1058" y="72066" class="title">Splatting</text>
+</a>
+<a href="https://arxiv.org/abs/2609.11434" target="_blank"><text x="1058" y="72089" class="link">PAPER ↗</text></a>
+<a href="https://github.com/gsmark36/complex-valued-quadratic-phase-gaussian" target="_blank"><text x="1152" y="72089" class="link">CODE ↗</text></a>
+</g>
+<g class="paper" data-title="M 3: Dense Matching Meets Multi-View Foundation Models for Monocular Gaussian Splatting SLAM">
+<line x1="770" y1="72199.0" x2="900" y2="72199.0" class="connector"/>
+<circle cx="900" cy="72199.0" r="9" fill="#F87171" class="node"/>
+<rect x="70" y="72136" width="700" height="126" rx="18" class="card" stroke="#F87171"/>
+<rect x="70" y="72136" width="8" height="126" rx="4" fill="#F87171"/>
+<text x="98" y="72163" class="meta" fill="#F87171">arXiv 2026</text>
+<text x="746" y="72163" class="category" text-anchor="end">SLAM &amp; Mapping</text>
+<a href="https://arxiv.org/abs/2603.16844" target="_blank">
+<text x="98" y="72192" class="title">M 3: Dense Matching Meets Multi-View Foundation Models</text>
+<text x="98" y="72214" class="title">for Monocular Gaussian Splatting SLAM</text>
+</a>
+<a href="https://arxiv.org/abs/2603.16844" target="_blank"><text x="98" y="72237" class="link">PAPER ↗</text></a>
+<text x="192" y="72237" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="OceanXL: Large-scale Underwater 3D Gaussian Splatting via Block Partitioning and Adaptive Pruning">
+<line x1="1030" y1="72347.0" x2="900" y2="72347.0" class="connector"/>
+<circle cx="900" cy="72347.0" r="9" fill="#F472B6" class="node"/>
+<rect x="1030" y="72284" width="700" height="126" rx="18" class="card" stroke="#F472B6"/>
+<rect x="1030" y="72284" width="8" height="126" rx="4" fill="#F472B6"/>
+<text x="1058" y="72311" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="1706" y="72311" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://arxiv.org/abs/2609.29985" target="_blank">
+<text x="1058" y="72340" class="title">OceanXL: Large-scale Underwater 3D Gaussian Splatting</text>
+<text x="1058" y="72362" class="title">via Block Partitioning and Adaptive Pruning</text>
+</a>
+<a href="https://arxiv.org/abs/2609.29985" target="_blank"><text x="1058" y="72385" class="link">PAPER ↗</text></a>
+<text x="1152" y="72385" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="Relightable Gaussian Splatting for Virtual Production Using Image-Based Illumination">
+<line x1="770" y1="72495.0" x2="900" y2="72495.0" class="connector"/>
+<circle cx="900" cy="72495.0" r="9" fill="#F472B6" class="node"/>
+<rect x="70" y="72432" width="700" height="126" rx="18" class="card" stroke="#F472B6"/>
+<rect x="70" y="72432" width="8" height="126" rx="4" fill="#F472B6"/>
+<text x="98" y="72459" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="746" y="72459" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://arxiv.org/abs/2605.09024" target="_blank">
+<text x="98" y="72488" class="title">Relightable Gaussian Splatting for Virtual Production</text>
+<text x="98" y="72510" class="title">Using Image-Based Illumination</text>
+</a>
+<a href="https://arxiv.org/abs/2605.09024" target="_blank"><text x="98" y="72533" class="link">PAPER ↗</text></a>
+<text x="192" y="72533" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="Reparametrizing 3D Gaussian Splatting for Real-Time Palette-based Color and Luminance Editing">
+<line x1="1030" y1="72643.0" x2="900" y2="72643.0" class="connector"/>
+<circle cx="900" cy="72643.0" r="9" fill="#F472B6" class="node"/>
+<rect x="1030" y="72580" width="700" height="126" rx="18" class="card" stroke="#F472B6"/>
+<rect x="1030" y="72580" width="8" height="126" rx="4" fill="#F472B6"/>
+<text x="1058" y="72607" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="1706" y="72607" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://arxiv.org/abs/2609.03897" target="_blank">
+<text x="1058" y="72636" class="title">Reparametrizing 3D Gaussian Splatting for Real-Time</text>
+<text x="1058" y="72658" class="title">Palette-based Color and Luminance Editing</text>
+</a>
+<a href="https://arxiv.org/abs/2609.03897" target="_blank"><text x="1058" y="72681" class="link">PAPER ↗</text></a>
+<a href="https://github.com/tedchao/ReparamGS-Palette" target="_blank"><text x="1152" y="72681" class="link">CODE ↗</text></a>
+</g>
+<g class="paper" data-title="Sparse-View 4D Gaussian Splatting via Spatiotemporal Priors and Generative Assistance">
+<line x1="770" y1="72791.0" x2="900" y2="72791.0" class="connector"/>
+<circle cx="900" cy="72791.0" r="9" fill="#FB923C" class="node"/>
+<rect x="70" y="72728" width="700" height="126" rx="18" class="card" stroke="#FB923C"/>
+<rect x="70" y="72728" width="8" height="126" rx="4" fill="#FB923C"/>
+<text x="98" y="72755" class="meta" fill="#FB923C">arXiv 2026</text>
+<text x="746" y="72755" class="category" text-anchor="end">Dynamic &amp; 4D</text>
+<a href="https://arxiv.org/abs/2610.04606" target="_blank">
+<text x="98" y="72784" class="title">Sparse-View 4D Gaussian Splatting via Spatiotemporal</text>
+<text x="98" y="72806" class="title">Priors and Generative Assistance</text>
+</a>
+<a href="https://arxiv.org/abs/2610.04606" target="_blank"><text x="98" y="72829" class="link">PAPER ↗</text></a>
+<text x="192" y="72829" class="muted">CODE PENDING</text>
+</g>
+<g class="paper" data-title="SplatBus: A Gaussian Splatting Viewer Framework via GPU Interprocess Communication">
+<line x1="1030" y1="72939.0" x2="900" y2="72939.0" class="connector"/>
+<circle cx="900" cy="72939.0" r="9" fill="#F472B6" class="node"/>
+<rect x="1030" y="72876" width="700" height="126" rx="18" class="card" stroke="#F472B6"/>
+<rect x="1030" y="72876" width="8" height="126" rx="4" fill="#F472B6"/>
+<text x="1058" y="72903" class="meta" fill="#F472B6">arXiv 2026</text>
+<text x="1706" y="72903" class="category" text-anchor="end">Gaussian Splatting</text>
+<a href="https://arxiv.org/abs/2601.15431" target="_blank">
+<text x="1058" y="72932" class="title">SplatBus: A Gaussian Splatting Viewer Framework via</text>
+<text x="1058" y="72954" class="title">GPU Interprocess Communication</text>
+</a>
+<a href="https://arxiv.org/abs/2601.15431" target="_blank"><text x="1058" y="72977" class="link">PAPER ↗</text></a>
+<a href="https://github.com/RockyXu66/splatbus" target="_blank"><text x="1152" y="72977" class="link">CODE ↗</text></a>
+</g>
+<path d="M 887 73106 L 900 73130 L 913 73106" fill="#94A3B8"/>
 </svg>
